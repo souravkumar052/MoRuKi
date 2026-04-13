@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MORUKI - Doorstep Mobile Repair</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff00cc, #6a00ff, #00c3ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.btn {
+  background: #ff6600;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 50px;
+  align-items: center;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-left p {
+  color: #ccc;
+}
+
+.contact p {
+  margin: 5px 0;
+}
+
+.cta {
+  background: linear-gradient(90deg, #ff6600, #ff3300);
+  border: none;
+  padding: 15px 25px;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.hero-right {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-right img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* SERVICES */
+.services {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: linear-gradient(135deg, #6a00ff, #ff00cc);
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* BOOKING */
+.booking {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+form input {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 260px;
+  border-radius: 6px;
+  border: none;
+}
+
+form button {
+  background: #ff6600;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  margin-top: 30px;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">MORUKI</div>
+  <button class="btn" onclick="scrollToBooking()">Book Now</button>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h2>Doorstep Mobile Repair</h2>
+    <p>Fast, Reliable & Affordable Service</p>
+
+    <div class="contact">
+      <p>📞 +91 8398862344</p>
+      <p>📧 moruki.service@gmail.com</p>
+      <p>💬 WhatsApp Available</p>
+    </div>
+
+    <button class="cta" onclick="scrollToBooking()">Get Instant Quote</button>
+  </div>
+
+  <div class="hero-right">
+    <!-- Replace with your image -->
+    <img src="your-image.jpg" alt="Mobile Repair">
+  </div>
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Screen Replacement</div>
+    <div class="card">Battery Replacement</div>
+    <div class="card">Charging Port Repair</div>
+    <div class="card">Water Damage Fix</div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <h2>Book a Repair</h2>
+  <form id="bookingForm">
+    <input type="text" placeholder="Device Model" required>
+    <input type="text" placeholder="Issue" required>
+    <input type="text" placeholder="Address" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 MORUKI Doorstep Mobile Repair</p>
+</footer>
+
+<script>
+// Scroll to booking section
+function scrollToBooking() {
+  document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+}
+
+// Form submission
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("✅ Booking submitted! We will contact you shortly.");
+});
+</script>
+
+</body>
+</html>
